@@ -1,0 +1,9 @@
+# Parking Lot Simulator - Requirements
+# No external dependencies required - uses only Python standard library
+
+# Standard Library Modules Used:
+# - uuid: For generating unique ticket IDs
+# - datetime: For timestamp and duration calculations
+# - abc: For abstract base classes (Vehicle)
+
+# Python Version: 3.7+
